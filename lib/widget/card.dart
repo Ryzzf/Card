@@ -31,14 +31,14 @@ class Tampilankartu extends StatelessWidget {
                   'https://i0.wp.com/hunterxhunter2016.wordpress.com/wp-content/uploads/2016/05/kilua.png?fit=1200%2C1038&ssl=1&w=640'),
             ),
             Text(
-              "Killua",
+              "Ryzzf",
               style: GoogleFonts.sourceSans3(
                   fontSize: 40,
                   color: Colors.white,
                   fontWeight: FontWeight.bold),
             ),
             Text(
-              "PEMBUNUH BAYARAN",
+              "MAHASIGMA",
               style: GoogleFonts.sourceSans3(
                   fontSize: 20,
                   color: Colors.teal.shade100,
@@ -78,6 +78,35 @@ class Tampilankartu extends StatelessWidget {
                 ),
               ),
             ),
+
+            Card(
+              margin: EdgeInsets.symmetric(vertical: 10, horizontal: 25),
+              child: ListTile(
+                leading: Icon(
+                  Icons.camera_alt,
+                  color: Colors.teal.shade100,
+                ),
+                title: Text(
+                  "@Ryzzf",
+                  style: GoogleFonts.sourceSans3(),
+                ),
+              ),
+            ),
+
+            Card(
+              margin: EdgeInsets.symmetric(vertical: 10, horizontal: 25),
+              child: ListTile(
+                leading: Icon(
+                  Icons.facebook,
+                  color: Colors.teal.shade100,
+                ),
+                title: Text(
+                  "Ryzzf",
+                  style: GoogleFonts.sourceSans3(),
+                ),
+              ),
+            ),
+
           ],
         ),
       )),
